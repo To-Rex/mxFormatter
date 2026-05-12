@@ -1,0 +1,28 @@
+name: mx_formatter
+description: >-
+  A Dart package for formatting quantities, percentages, and monetary values.
+  Removes trailing zeros and adds thousand separators with ease.
+version: 1.0.0
+repository: https://github.com/your-username/mx_formatter
+issue_tracker: https://github.com/your-username/mx_formatter/issues
+
+topics:
+  - formatting
+  - numbers
+  - utilities
+  - money
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0

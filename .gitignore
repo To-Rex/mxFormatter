@@ -1,0 +1,21 @@
+# Dart / pub
+.dart_tool/
+.pub-cache/
+.pub/
+build/
+pubspec.lock
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Coverage
+coverage/
